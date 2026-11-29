@@ -213354,5 +213354,121 @@
         "id": 46
       }
     ]
+  },
+  "2026-11-29": {
+    "name": "[ 영어 대화 가이드 ] fill in for / replace / take one's place",
+    "youtube_url": "https://youtu.be/SfKHiZVDqeU?si=vVJokbOtNHj27GSC",
+    "keywords": [
+      {
+        "en": "A: Alright.<span style=\"color:#976D57\"><strong> Listen up.</strong></span> I have some news.",
+        "ko": "자, 다들 잘 들어. 소식이 좀 있어.",
+        "bold_words": [
+          "Listen up."
+        ],
+        "id": 1
+      },
+      {
+        "en": "listen up.",
+        "ko": "(나보다 동료, 후배들한테만 사용) 집중해봐, 주목해봐, 내말좀들어봐",
+        "bold_words": [],
+        "id": 2
+      },
+      {
+        "en": "Mrs. Jamison won’t becoming to work for a while.",
+        "ko": "Jamison씨는 당분간 일을 못나오실거야.",
+        "bold_words": [],
+        "id": 3
+      },
+      {
+        "en": "for a while",
+        "ko": "한동안",
+        "bold_words": [],
+        "id": 4
+      },
+      {
+        "en": "B: What?Why?",
+        "ko": "뭐라고요? 왜요?",
+        "bold_words": [],
+        "id": 5
+      },
+      {
+        "en": "A: She has some family matters to <span style=\"color:#976D57\"><strong>attend to</strong></span> but <span style=\"color:#976D57\"><strong>I’ll spare you</strong></span> the details.",
+        "ko": "집안 일이 좀 생겼는데 자세한건 생략할게.",
+        "bold_words": [
+          "attend to",
+          "I’ll spare you"
+        ],
+        "id": 6
+      },
+      {
+        "en": "have (sth) to attend to",
+        "ko": "단순히 “할 일이 있다” 라는 의미 (그 외에도 처리할일 있다./ 해결할일이 있다.",
+        "bold_words": [],
+        "id": 7
+      },
+      {
+        "en": "She has asked me to appoint one of you to take her place until she comes back.",
+        "ko": "너네 중 한 명을 그녀의 자리로 임명해서 그녀가 돌아올 때까지 역할을 시키라고 나한테 부탁하셨어.",
+        "bold_words": [],
+        "id": 8
+      },
+      {
+        "en": "C: Yeah. I’ll <span style=\"color:#487CA5\"><strong>fill in</strong></span> for her",
+        "ko": "네. 제가 할게요.",
+        "bold_words": [
+          "fill in"
+        ],
+        "id": 9
+      },
+      {
+        "en": "B: What?No! You think you can <span style=\"color:#487CA5\"><strong>fill her shoes</strong></span>?",
+        "ko": "뭐라고? 안돼요! 너가 그 역할을 해내겠다고?",
+        "bold_words": [
+          "fill her shoes"
+        ],
+        "id": 10
+      },
+      {
+        "en": "fill one’s soes",
+        "ko": "그사람 대신해서 잘 수행해낸다.",
+        "bold_words": [],
+        "id": 11
+      },
+      {
+        "en": "It’s ridiculous. It should be me.",
+        "ko": "말도 안돼요. 제가 해야죠.",
+        "bold_words": [],
+        "id": 12
+      },
+      {
+        "en": "A: Alright. Listen. Remember, this is just temporary.",
+        "ko": "알았어 알았어. 잘 들어봐. 이건 임시적인라는걸 잊지 마.",
+        "bold_words": [],
+        "id": 13
+      },
+      {
+        "en": "<span style=\"color:#487CA5\"><strong>No one is replacing her for good.</strong></span> Ok?",
+        "ko": "그녀를 아예 대체하는게 아니야.",
+        "bold_words": [
+          "No one is replacing her for good."
+        ],
+        "id": 14
+      },
+      {
+        "en": "replace",
+        "ko": "대체하다.",
+        "bold_words": [],
+        "id": 15
+      },
+      {
+        "en": "Se wants me to make<span style=\"color:#487CA5\"><strong> this decision on her behalf </strong></span>so you’re just going to have to go with it this time.",
+        "ko": "나보고 대신해서 이 결정을 내려달라고 하셨으니까 이번에는 그냥 따라야 돼.",
+        "bold_words": [
+          "this decision on her behalf"
+        ],
+        "id": 16
+      }
+    ],
+    "my_sentences": []
   }
 }
