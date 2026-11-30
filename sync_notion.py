@@ -667,7 +667,9 @@ def sync_youtube_db(force=False):
 
     # ── 기존 JSON 로드 (증분 동기화용) ──────────────────────────
     existing = {}
-    if not force and os.path.exists(YOUTUBE_JSON):
+    if force:
+        print('    전체 재동기화 모드: 기존 데이터를 초기화하고 모든 페이지를 다시 동기화합니다.')
+    elif os.path.exists(YOUTUBE_JSON):
         try:
             with open(YOUTUBE_JSON, 'r', encoding='utf-8') as f:
                 existing = json.load(f)
@@ -773,8 +775,11 @@ def sync_youtube_db(force=False):
         }
         new_count += 1
 
-        # 10개마다 중간 저장 (중간에 중단돼도 데이터 보존)
-        if new_count % 10 == 0:
+        # 10개마다 중간 저장 (증분 동기화 시 중간에 중단돼도 데이터 보존)
+        # 전체 재동기화(force=True)에서는 중간 실패 시 기존 전체 데이터가 일부 데이터로
+        # 덮어씌워지는 것을 막기 위해 모든 페이지 파싱이 끝난 뒤 한 번에 저장한다.
+        if not force and new_count % 10 == 0:
+            os.makedirs(os.path.dirname(YOUTUBE_JSON), exist_ok=True)
             with open(YOUTUBE_JSON, 'w', encoding='utf-8') as f:
                 json.dump(result, f, ensure_ascii=False, indent=2)
             print(f'    중간 저장 완료 ({new_count}개 신규)')
@@ -783,6 +788,10 @@ def sync_youtube_db(force=False):
     os.makedirs(os.path.dirname(YOUTUBE_JSON), exist_ok=True)
     with open(YOUTUBE_JSON, 'w', encoding='utf-8') as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
+
+    if force:
+        print(f'[동기화 완료] 전체 재동기화 총 {len(result)}개 → {YOUTUBE_JSON}')
+        return f'유튜브 학습 데이터 {len(result)}개 전체 재동기화 완료'
 
     print(f'[동기화 완료] 총 {len(result)}개 (신규 {new_count}개, 건너뜀 {skip_count}개) → {YOUTUBE_JSON}')
     return f'유튜브 학습 데이터 {len(result)}개 저장 완료 (신규 {new_count}개)'
@@ -798,7 +807,7 @@ def sync_book_db():
     Notion 책 학습 페이지 블록을 파싱하여 data/book_units.json 저장.
 
     [업데이트 v1 변경사항]
-    - NOTION_DB_ID_BOOK 값은 실제로는 DB ID가 아니라 Notion 페이지 ID
+    - NOTION_DB_ID_BOOK (712a0f395aad4dd1a399a844fa97656b)는 실제로 Notion 페이지 ID
     - 해당 페이지의 모든 블록을 직접 가져와 heading_3 기준으로 UNIT 분류
     - bulleted_list_item, numbered_list_item, paragraph 등 다양한 블록 타입 파싱
     - 들여쓰기된 자식 블록 재귀 처리
