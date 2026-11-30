@@ -6,6 +6,8 @@
 import os
 import re
 import json
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from flask import Flask, render_template, jsonify, request, abort
 from dotenv import load_dotenv
 
@@ -180,7 +182,9 @@ def sync_notion():
     try:
         # sync_notion 모듈 임포트 후 동기화 실행
         import sync_notion
-        result = sync_notion.run_sync()
+        body = request.get_json(silent=True) or {}
+        force = bool(body.get('force', False))
+        result = sync_notion.run_sync(force=force)
         return jsonify({'success': True, 'message': result})
     except Exception as e:
         return jsonify({'success': False, 'message': str(e)}), 500
@@ -211,11 +215,14 @@ def not_found(e):
 # ============================================================
 
 def scheduled_sync():
-    """매일 자동 동기화 실행"""
-    print("[스케줄러] Notion 자동 동기화 시작...")
+    """매일 자동 동기화 실행 (매월 1일 KST는 전체 리셋 후 재동기화)"""
+    now_kst = datetime.now(ZoneInfo("Asia/Seoul"))
+    is_monthly_reset = (now_kst.day == 1)
+    mode_label = "매월 1일 전체 재동기화" if is_monthly_reset else "일일 증분 동기화"
+    print(f"[스케줄러] Notion 자동 동기화 시작 ({mode_label})...")
     try:
         import sync_notion
-        result = sync_notion.run_sync()
+        result = sync_notion.run_sync(force=is_monthly_reset)
         print(f"[스케줄러] 동기화 완료: {result}")
     except Exception as e:
         print(f"[스케줄러] 동기화 실패: {e}")
