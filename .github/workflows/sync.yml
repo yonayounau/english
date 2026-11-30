@@ -3,8 +3,15 @@ name: Notion 동기화 + 정적 사이트 빌드
 on:
   schedule:
     # 21:00 UTC = 06:00 KST (매일)
+    # 매월 1일(KST)에는 기존 데이터를 리셋하고 전체 재동기화(--force) 실행
     - cron: '0 21 * * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '전체 재동기화 (기존 데이터 리셋 후 모든 페이지 다시 가져오기)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -31,12 +38,34 @@ jobs:
       - name: 의존성 설치
         run: pip install -r requirements.txt
 
-      - name: Notion 동기화 (증분)
+      - name: 동기화 모드 결정 (매월 1일 KST 또는 수동 강제 시 전체 재동기화)
+        id: sync-mode
+        run: |
+          KST_DATE=$(TZ=Asia/Seoul date +%Y-%m-%d)
+          KST_DAY=$(TZ=Asia/Seoul date +%d)
+          if [ "${{ github.event.inputs.force }}" = "true" ] || { [ "${{ github.event_name }}" = "schedule" ] && [ "$KST_DAY" = "01" ]; }; then
+            echo "force=true" >> "$GITHUB_OUTPUT"
+            echo "mode=full" >> "$GITHUB_OUTPUT"
+            echo "kst_date=$KST_DATE" >> "$GITHUB_OUTPUT"
+            echo "전체 재동기화 모드 (KST: $KST_DATE)"
+          else
+            echo "force=false" >> "$GITHUB_OUTPUT"
+            echo "mode=incremental" >> "$GITHUB_OUTPUT"
+            echo "kst_date=$KST_DATE" >> "$GITHUB_OUTPUT"
+            echo "증분 동기화 모드 (KST: $KST_DATE)"
+          fi
+
+      - name: Notion 동기화
         env:
           NOTION_API_KEY: ${{ secrets.NOTION_API_KEY }}
           NOTION_DB_ID_YOUTUBE: ${{ secrets.NOTION_DB_ID_YOUTUBE }}
           NOTION_DB_ID_BOOK: ${{ secrets.NOTION_DB_ID_BOOK }}
-        run: python sync_notion.py all
+        run: |
+          if [ "${{ steps.sync-mode.outputs.force }}" = "true" ]; then
+            python sync_notion.py all --force
+          else
+            python sync_notion.py all
+          fi
 
       - name: 정적 사이트 데이터 빌드
         run: python build_static.py
@@ -50,7 +79,11 @@ jobs:
             echo "변경사항 없음, 커밋 생략"
             exit 0
           fi
-          git commit -m "chore: daily Notion sync ($(date -u +%Y-%m-%d))"
+          if [ "${{ steps.sync-mode.outputs.mode }}" = "full" ]; then
+            git commit -m "chore: monthly full Notion sync (${{ steps.sync-mode.outputs.kst_date }})"
+          else
+            git commit -m "chore: daily Notion sync (${{ steps.sync-mode.outputs.kst_date }})"
+          fi
 
           # concurrency로 동시 실행은 막았지만, 그 사이 다른 경로(예: 로컬에서
           # 직접 push)로 main이 앞서갔을 가능성에 대비해 재시도한다.
