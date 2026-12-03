@@ -171804,5 +171804,313 @@
         "id": 50
       }
     ]
+  },
+  "2026-12-03": {
+    "name": "영어회화 표현 - \"내 기억이 맞다면\"",
+    "youtube_url": "https://youtu.be/llBplkP2sqU",
+    "keywords": [
+      {
+        "en": "I got these almost a year ago.",
+        "ko": "이걸 거의 1년 전에 샀어요.",
+        "bold_words": [],
+        "id": 1
+      },
+      {
+        "en": "(and) <span style=\"color:#B84C75\"><strong>If I remember correctly,</strong></span> I paid a little over 200 dollars.",
+        "ko": "제 기억이 맞다면, 200달러 조금 넘게 줬어요,",
+        "bold_words": [
+          "If I remember correctly,"
+        ],
+        "id": 2
+      },
+      {
+        "en": "If I remember correctly,",
+        "ko": "내 기억이 맞다면, 내가 맞게 기억하고 있다면",
+        "bold_words": [],
+        "id": 3
+      },
+      {
+        "en": "But <span style=\"color:#B84C75\"><strong>the last time I checked</strong></span>, they’ve recently been discontinued by the manufacturer.",
+        "ko": "근데 제조사에서 단종시킨 걸로 알고 있어요.",
+        "bold_words": [
+          "the last time I checked"
+        ],
+        "id": 4
+      },
+      {
+        "en": "the last time I checked,",
+        "ko": "내가 마지막으로 확인 했을 때는→ 나가 알기로는(=as far as I know, based on what I  know) 공식적인 자료뿐아니라, 전해들은 소식",
+        "bold_words": [],
+        "id": 5
+      },
+      {
+        "en": "<span style=\"color:#B84C75\"><strong>From what I hear</strong></span>, they weren’t very popular",
+        "ko": "그렇게 인기가 많지 않았다나봐요.",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 6
+      },
+      {
+        "en": "From what I hear",
+        "ko": "내가 듣기로는 =내가 알기로는",
+        "bold_words": [],
+        "id": 7
+      },
+      {
+        "en": "<span style=\"color:#B84C75\"><strong>My understanding is (that</strong></span><span style=\"color:#B84C75\">)</span> you can only get these used now.",
+        "ko": "그래서 제가 알기로는 이제 이건 중고로만 구할 수 있어요.",
+        "bold_words": [
+          "My understanding is (that"
+        ],
+        "id": 8
+      },
+      {
+        "en": "My understanding is (that)",
+        "ko": "내가 알기로는",
+        "bold_words": [],
+        "id": 9
+      },
+      {
+        "en": "",
+        "ko": "• 과거의 가격/날짜 기억을 더듬을 때 👉 If I remember correctly",
+        "bold_words": [],
+        "id": 10
+      },
+      {
+        "en": "",
+        "ko": "• 예전에 본 정보나 상태를 말할 때 👉 The last time I checked",
+        "bold_words": [],
+        "id": 11
+      },
+      {
+        "en": "",
+        "ko": "• 주변 평판이나 소문을 전할 때 👉 From what I hear",
+        "bold_words": [],
+        "id": 12
+      },
+      {
+        "en": "I got these almost a year ago.",
+        "ko": "• 상황이나 규정을 파악해서 설명할 때 👉 My understanding is (that)",
+        "bold_words": [],
+        "id": 13
+      },
+      {
+        "en": "If I remember correctly, I paid a little over 200 dollars.",
+        "ko": "",
+        "bold_words": [],
+        "id": 14
+      },
+      {
+        "en": "But the last time I checked, they’ve recently been discontinued by the manufacturer",
+        "ko": "",
+        "bold_words": [],
+        "id": 15
+      },
+      {
+        "en": "From what I hear, they weren’t very popular",
+        "ko": "",
+        "bold_words": [],
+        "id": 16
+      },
+      {
+        "en": "So, my understanding is (that) you can only get these used now.",
+        "ko": "",
+        "bold_words": [],
+        "id": 17
+      }
+    ],
+    "my_sentences": [
+      {
+        "en": "<strong>If I remember correctly</strong>",
+        "ko": "(내 기억이 맞다면) 과거의 숫자, 날짜, 장소, 약속 등 머릿속 기억을 더듬으며 말할 때 사용",
+        "bold_words": [
+          "If I remember correctly"
+        ],
+        "id": 1
+      },
+      {
+        "en": "<strong>If I remember correctly</strong>, the warranty on this laptop is valid for two years.",
+        "ko": "(제 기억이 맞다면, 이 노트북의 보증 기간은 2년이에요.)",
+        "bold_words": [
+          "If I remember correctly"
+        ],
+        "id": 2
+      },
+      {
+        "en": "<strong>If I remember correctly</strong>, she used to live in Chicago before moving to Seoul.",
+        "ko": "(내 기억이 맞다면, 그녀는 서울로 이사 오기 전에 시카고에 살았었어.)",
+        "bold_words": [
+          "If I remember correctly"
+        ],
+        "id": 3
+      },
+      {
+        "en": "We parked on the third floor of the garage, <strong>if I remember correctly</strong>.",
+        "ko": "(제 기억이 맞다면, 우리 주차장 3층에 차를 댔어요.)",
+        "bold_words": [
+          "if I remember correctly"
+        ],
+        "id": 4
+      },
+      {
+        "en": "<strong>If I remember correctly</strong>, the total bill came out to around 80 dollars.",
+        "ko": "(내 기억이 맞다면, 총 계산서가 80달러 정도 나왔었어.)",
+        "bold_words": [
+          "If I remember correctly"
+        ],
+        "id": 5
+      },
+      {
+        "en": "<strong>If I remember correctly</strong>, you mentioned that you’re allergic to peanuts.",
+        "ko": "(제 기억이 맞다면, 땅콩 알레르기가 있다고 말씀하셨던 것 같아요.)",
+        "bold_words": [
+          "If I remember correctly"
+        ],
+        "id": 6
+      },
+      {
+        "en": "The last time I checked",
+        "ko": "(내가 마지막으로 확인했을 때는) 내가 과거에 직접 보거나 확인한 사실을 기준으로 말하며, \"그사이 바뀌었을 수도 있지만 내가 알기론 그렇다\"는 뉘앙스",
+        "bold_words": [],
+        "id": 7
+      },
+      {
+        "en": "<strong>The last time I checked</strong>, there were still a few tickets left for Saturday's show.",
+        "ko": "(내가 마지막으로 확인했을 때는, 토요일 공연 표가 아직 몇 장 남아 있었어.)",
+        "bold_words": [
+          "The last time I checked"
+        ],
+        "id": 8
+      },
+      {
+        "en": "<strong>The last time I checked</strong>, the flight wasn't delayed at all.",
+        "ko": "(제가 마지막으로 확인했을 때는, 비행기가 전혀 연착되지 않았어요.)",
+        "bold_words": [
+          "The last time I checked"
+        ],
+        "id": 9
+      },
+      {
+        "en": "<strong>The last time I checked</strong>, he was still working at the marketing agency.",
+        "ko": "(내가 마지막으로 들은 바로는, 그 친구 아직 그 마케팅 에이전시에서 일하고 있었어.)",
+        "bold_words": [
+          "The last time I checked"
+        ],
+        "id": 10
+      },
+      {
+        "en": "<strong>The last time I checked</strong>, the subway stops running around midnight.",
+        "ko": "(내가 마지막으로 확인했을 때는, 지하철이 자정 무렵에 끊겼어.)",
+        "bold_words": [
+          "The last time I checked"
+        ],
+        "id": 11
+      },
+      {
+        "en": "<strong>The last time I checked</strong>, the project was right on schedule.",
+        "ko": "(제가 마지막으로 확인했을 때는, 프로젝트가 일정대로 딱 맞게 진행 중이었습니다.)",
+        "bold_words": [
+          "The last time I checked"
+        ],
+        "id": 12
+      },
+      {
+        "en": "<strong>From what I hear</strong>",
+        "ko": "(내가 듣기로는 / 듣자 하니) 직접 겪은 일이 아니라 주변 사람들의 평판, 소문, 전해 들은 이야기를 근거",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 13
+      },
+      {
+        "en": "<strong>From what I hear</strong>, the new Italian restaurant downtown is always packed.",
+        "ko": "(내가 듣기로는, 시내에 새로 생긴 이탈리아 식당은 항상 사람들로 꽉 찬대.)",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 14
+      },
+      {
+        "en": "<strong>From what I hear</strong>, living in that neighborhood is quite expensive.",
+        "ko": "(듣자 하니, 그 동네에 사는 건 생활비가 꽤 비싸다더라.)",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 15
+      },
+      {
+        "en": "<strong>From what I hear</strong>, the interview process at that company is pretty tough.",
+        "ko": "(내가 듣기로는, 그 회사 면접 과정이 꽤 까다롭다고 해.)",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 16
+      },
+      {
+        "en": "<strong>From what I hear</strong>, they’re planning to launch the new model this fall.",
+        "ko": "(내가 듣기로는, 그들이 올가을에 신모델을 출시할 계획이라나 봐.)",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 17
+      },
+      {
+        "en": "<strong>From what I hear</strong>, everyone had a blast at the company retreat.",
+        "ko": "(듣자 하니, 다들 회사 워크숍에서 엄청 즐거운 시간을 보냈다더라.)",
+        "bold_words": [
+          "From what I hear"
+        ],
+        "id": 18
+      },
+      {
+        "en": "<strong>My understanding is (that)</strong>",
+        "ko": "(제가 파악하기로는 / 제가 알기로는) 여러 정황, 공지, 설명을 종합해 공식적으로 이해한 내용을 차분하게 전달할 때",
+        "bold_words": [
+          "My understanding is (that)"
+        ],
+        "id": 19
+      },
+      {
+        "en": "<strong>My understanding is that</strong> all employees are required to complete this training by Friday.",
+        "ko": "(제가 파악하기로는, 모든 직원이 금요일까지 이 교육을 이수해야 하는 것으로 알고 있습니다.)",
+        "bold_words": [
+          "My understanding is that"
+        ],
+        "id": 20
+      },
+      {
+        "en": "<strong>My understanding is that</strong> the discount only applies to first-time customers.",
+        "ko": "(제가 이해하기로는, 그 할인은 첫 구매 고객에게만 적용되는 것으로 알고 있습니다.)",
+        "bold_words": [
+          "My understanding is that"
+        ],
+        "id": 21
+      },
+      {
+        "en": "<strong>My understanding is</strong> we’ll be working remotely twice a week starting next month.",
+        "ko": "(제가 알기로는, 다음 달부터 주 2회 재택근무를 하게 될 예정입니다.)",
+        "bold_words": [
+          "My understanding is"
+        ],
+        "id": 22
+      },
+      {
+        "en": "<strong>My understanding is that</strong> the issue has already been resolved by the IT team.",
+        "ko": "(제가 파악하기로는, 그 문제는 IT 팀에서 이미 해결한 것으로 알고 있습니다.)",
+        "bold_words": [
+          "My understanding is that"
+        ],
+        "id": 23
+      },
+      {
+        "en": "<strong>My understanding is that</strong> a deposit is required to confirm the reservation.",
+        "ko": "(제가 알기로는, 예약을 확정하려면 보증금을 내야 하는 것으로 알고 있습니다.)",
+        "bold_words": [
+          "My understanding is that"
+        ],
+        "id": 24
+      }
+    ]
   }
 }
