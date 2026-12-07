@@ -172118,5 +172118,429 @@
     "youtube_url": "",
     "keywords": [],
     "my_sentences": []
+  },
+  "2026-12-06": {
+    "name": "구동사) make up(take up, accout for, compensate for)",
+    "youtube_url": "https://youtu.be/KJritAFWnUM",
+    "keywords": [
+      {
+        "en": "<strong>make up</strong>",
+        "ko": "1. 지어내다",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 1
+      },
+      {
+        "en": "I just <span style=\"color:#487CA5\"><strong>made it(that) up</strong></span>",
+        "ko": "(그거) 내가 그냥 지어낸거야",
+        "bold_words": [
+          "made it(that) up"
+        ],
+        "id": 2
+      },
+      {
+        "en": "Are you (just) <span style=\"color:#487CA5\"><strong>making that up?</strong></span>",
+        "ko": "너 그거 (그냥) 지어내는 거야?",
+        "bold_words": [
+          "making that up?"
+        ],
+        "id": 3
+      },
+      {
+        "en": "I think she just <span style=\"color:#487CA5\"><strong>made that up.</strong></span>",
+        "ko": "걔 그거 그냥 지어낸거 같은데",
+        "bold_words": [
+          "made that up."
+        ],
+        "id": 4
+      },
+      {
+        "en": "I think she’s just <span style=\"color:#487CA5\"><strong>making that up</strong></span>.",
+        "ko": "걔 그거 그냥 지어내는 거 같아",
+        "bold_words": [
+          "making that up"
+        ],
+        "id": 5
+      },
+      {
+        "en": "I’ll just <span style=\"color:#487CA5\"><strong>make something up</strong></span>.",
+        "ko": "내가 알아서 그냥 뭐 지어낼게(대충 둘러댈게)",
+        "bold_words": [
+          "make something up"
+        ],
+        "id": 6
+      },
+      {
+        "en": "<strong>make up</strong>",
+        "ko": "2. 만회하다. 부족했거나 잘못 된 일을 만회하다.",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 7
+      },
+      {
+        "en": "make up for something",
+        "ko": "(= compensate for, 좀더 formal한 표현)",
+        "bold_words": [],
+        "id": 8
+      },
+      {
+        "en": "I’ll <span style=\"color:#487CA5\"><strong>make up for </strong></span>it next week.",
+        "ko": "다음 주에 만회할게요. 채울게요.",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 9
+      },
+      {
+        "en": "I know you’re disappointed but I promised I’ll <span style=\"color:#487CA5\"><strong>make up for </strong></span>everything.",
+        "ko": "실망한 거 알지만, 내가 다 만회할게.",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 10
+      },
+      {
+        "en": "I know I made a lot of mistakes I;m really going to <span style=\"color:#487CA5\"><strong>make up for </strong></span>everything.",
+        "ko": "내가 실수를 많이 한 거 알아요. 정말 다 만회할게요.",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 11
+      },
+      {
+        "en": "<strong>make it up to someone</strong>",
+        "ko": "누군가에게 부족하게 하거나, 화나게 했을 떄 돈이 아닌 노력으로 보상하다.",
+        "bold_words": [
+          "make it up to someone"
+        ],
+        "id": 12
+      },
+      {
+        "en": "I felt bad about last time so I want to<span style=\"color:#487CA5\"><strong> make it up to you.</strong></span>",
+        "ko": "그 때 미안했어요. 너에게 만회하고 싶어요.",
+        "bold_words": [
+          "make it up to you."
+        ],
+        "id": 13
+      },
+      {
+        "en": "<strong>make up</strong>",
+        "ko": "3. (특정 비율을) 차지한다. (=accout for)",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 14
+      },
+      {
+        "en": "Women only <span style=\"color:#487CA5\">make up </span>about 20% of the entire staff.",
+        "ko": "여성은 전체 직원의 20% 밖에 차지하지 않는다.",
+        "bold_words": [],
+        "id": 15
+      },
+      {
+        "en": "Women <span style=\"color:#8A67AB\">take up</span> about 20% of the entire staff.",
+        "ko": "여성은 전체 직원의 20%를 차지한다.",
+        "bold_words": [],
+        "id": 16
+      },
+      {
+        "en": "",
+        "ko": "make up은 말그대로 차지 한다는 느낌이고,",
+        "bold_words": [],
+        "id": 17
+      },
+      {
+        "en": "make up",
+        "ko": "take up은 그렇게 차지해서 안좋은 뉘앙스, 방해된다, 부담스럽다의 뉘앙스",
+        "bold_words": [],
+        "id": 18
+      },
+      {
+        "en": "I just made it up",
+        "ko": "",
+        "bold_words": [],
+        "id": 19
+      },
+      {
+        "en": "Are you making that up?",
+        "ko": "",
+        "bold_words": [],
+        "id": 20
+      },
+      {
+        "en": "i think she’s just making that up",
+        "ko": "",
+        "bold_words": [],
+        "id": 21
+      },
+      {
+        "en": "I think she just made that up",
+        "ko": "",
+        "bold_words": [],
+        "id": 22
+      },
+      {
+        "en": "I’ll just make something up",
+        "ko": "make up for <무엇>",
+        "bold_words": [],
+        "id": 23
+      },
+      {
+        "en": "I’ll make up for it next week",
+        "ko": "",
+        "bold_words": [],
+        "id": 24
+      },
+      {
+        "en": "I know you’re disappointed but I promise I’ll make it up for  everything.",
+        "ko": "",
+        "bold_words": [],
+        "id": 25
+      },
+      {
+        "en": "I know I made a lot of mistakes I’m really going to make up for everything.",
+        "ko": "",
+        "bold_words": [],
+        "id": 26
+      },
+      {
+        "en": "*make it up to",
+        "ko": "",
+        "bold_words": [],
+        "id": 27
+      },
+      {
+        "en": "I felt bad about last time so I want to make it up to you.",
+        "ko": "",
+        "bold_words": [],
+        "id": 28
+      },
+      {
+        "en": "make up",
+        "ko": "",
+        "bold_words": [],
+        "id": 29
+      },
+      {
+        "en": "Women just make up about 20% of entire staff",
+        "ko": "",
+        "bold_words": [],
+        "id": 30
+      },
+      {
+        "en": "Women take upabout 20% of  the entir staff",
+        "ko": "",
+        "bold_words": [],
+        "id": 31
+      }
+    ],
+    "my_sentences": [
+      {
+        "en": "<strong>make up</strong>",
+        "ko": "(이야기·핑계 등을 지어내다)사실이 아닌 것을 만들어내거나 대충 둘러댈 때 씁니다.",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 1
+      },
+      {
+        "en": "Stop <strong>making up</strong> excuses and just tell me the truth.",
+        "ko": "(변명 좀 그만 지어내고 그냥 사실대로 말해.)",
+        "bold_words": [
+          "making up"
+        ],
+        "id": 2
+      },
+      {
+        "en": "He <strong>made up</strong> a funny story to entertain the kids.",
+        "ko": "(그는 아이들을 즐겁게 해주려고 재미있는 이야기를 지어냈다.)",
+        "bold_words": [
+          "made up"
+        ],
+        "id": 3
+      },
+      {
+        "en": "Did that really happen, or are you <strong>making it up</strong>?",
+        "ko": "(그거 진짜 있었던 일이야, 아니면 네가 지어낸 거야?)",
+        "bold_words": [
+          "making it up"
+        ],
+        "id": 4
+      },
+      {
+        "en": "I forgot to do my homework, so I had to <strong>make something up</strong> on the spot.",
+        "ko": "(숙제하는 걸 깜빡해서 그 자리에서 아무 말이나 지어내야 했다.)",
+        "bold_words": [
+          "make something up"
+        ],
+        "id": 5
+      },
+      {
+        "en": "Don't believe everything she says; she tends to <strong>make things up</strong>.",
+        "ko": "(그녀가 하는 말을 다 믿지 마. 말을 지어내는 경향이 있어.)",
+        "bold_words": [
+          "make things up"
+        ],
+        "id": 6
+      },
+      {
+        "en": "<strong>make up for something</strong>",
+        "ko": "(부족한 점·실수·시간 등을 만회하다/보충하다) 빠진 시간이나 실수 같은 '상황/대상'을 채워 넣을 때 사용하며, 격식을 차릴 때는 compensate for로 바꿀 수 있습니다.",
+        "bold_words": [
+          "make up for something"
+        ],
+        "id": 7
+      },
+      {
+        "en": "I worked overtime today to <strong>make up for</strong> leaving early yesterday.",
+        "ko": "(어제 조퇴한 걸 만회하려고 오늘 야근을 했어.)",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 8
+      },
+      {
+        "en": "Nothing can <strong>make up for</strong> the time we lost.",
+        "ko": "(우리가 잃어버린 시간을 만회할 수 있는 건 아무것도 없다.)",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 9
+      },
+      {
+        "en": "She studied twice as hard to <strong>make up for</strong> her poor test score.",
+        "ko": "(그녀는 저조한 시험 점수를 만회하기 위해 두 배로 열심히 공부했다.)",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 10
+      },
+      {
+        "en": "The company offered a discount to <strong>make up for</strong> the shipping delay.",
+        "ko": "(그 회사는 배송 지연을 만회하기 위해 할인을 제공했다.)",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 11
+      },
+      {
+        "en": "We need to speed up now to <strong>make up for</strong> lost time.",
+        "ko": "(늦어진 시간을 만회하려면 지금 속도를 내야 해.)",
+        "bold_words": [
+          "make up for"
+        ],
+        "id": 12
+      },
+      {
+        "en": "<strong>make it up to someone</strong>",
+        "ko": "(서운하게 하거나 잘못한 것을 누군가에게 만회하다)",
+        "bold_words": [
+          "make it up to someone"
+        ],
+        "id": 13
+      },
+      {
+        "en": "I'm sorry I missed your birthday party. Let me <strong>make it up to you</strong> this weekend.",
+        "ko": "(생일 파티에 못 가서 미안해. 이번 주말에 내가 꼭 만회할게.)",
+        "bold_words": [
+          "make it up to you"
+        ],
+        "id": 14
+      },
+      {
+        "en": "He forgot their anniversary, so he bought flowers to <strong>make it up to her</strong>.",
+        "ko": "(그는 기념일을 깜빡해서 그녀에게 만회하려고 꽃을 샀다.)",
+        "bold_words": [
+          "make it up to her"
+        ],
+        "id": 15
+      },
+      {
+        "en": "You've helped me so much lately; how can I ever <strong>make it up to you</strong>?",
+        "ko": "(요즘 네가 날 너무 많이 도와줬는데, 이 은혜를 어떻게 다 갚지?)",
+        "bold_words": [
+          "make it up to you"
+        ],
+        "id": 16
+      },
+      {
+        "en": "I know I canceled our plans at the last minute, so dinner is on me to <strong>make it up to you</strong>.",
+        "ko": "(갑자기 약속 취소한 거 미안해서 내가 만회하는 셈 치고 저녁 살게.)",
+        "bold_words": [
+          "make it up to you"
+        ],
+        "id": 17
+      },
+      {
+        "en": "She promised to <strong>make it up to the team</strong> after missing the deadline.",
+        "ko": "(그녀는 마감 기한을 놓친 후 팀원들에게 반드시 만회하겠다고 약속했다.)",
+        "bold_words": [
+          "make it up to the team"
+        ],
+        "id": 18
+      },
+      {
+        "en": "<strong>make up</strong>",
+        "ko": "(비율·공간·시간을 차지하다)",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 19
+      },
+      {
+        "en": "",
+        "ko": "make up / account for: 전체 중 몇 퍼센트를 '구성하다/차지하다' (객관적 수치)",
+        "bold_words": [],
+        "id": 20
+      },
+      {
+        "en": "",
+        "ko": "take up: 시간·공간·비중을 '차지해서 부담스럽거나 방해가 되다' (부정적/부담스러운 뉘앙스)",
+        "bold_words": [],
+        "id": 21
+      },
+      {
+        "en": "Online sales <strong>make up</strong> nearly 70% of our total revenue.",
+        "ko": "(온라인 매출이 전체 수익의 거의 70%를 차지한다.)",
+        "bold_words": [
+          "make up"
+        ],
+        "id": 22
+      },
+      {
+        "en": "International students <strong>account for</strong> a large portion of the university.",
+        "ko": "(유학생들이 그 대학의 큰 비중을 차지하고 있다.)",
+        "bold_words": [
+          "account for"
+        ],
+        "id": 23
+      },
+      {
+        "en": "Rent <strong>takes up</strong> almost half of my monthly paycheck.",
+        "ko": "(월세가 내 월급의 거의 절반을 차지한다. — 부담스러운 뉘앙스)",
+        "bold_words": [
+          "takes up"
+        ],
+        "id": 24
+      },
+      {
+        "en": "This old sofa <strong>takes up</strong> too much space in the living room.",
+        "ko": "(이 낡은 소파가 거실 공간을 너무 많이 차지한다. — 방해되는 뉘앙스)",
+        "bold_words": [
+          "takes up"
+        ],
+        "id": 25
+      },
+      {
+        "en": "Answering emails <strong>took up</strong> my entire morning, so I couldn't get any real work done.",
+        "ko": "(이메일 답장하느라 오전 시간을 다 잡아먹어서 정작 중요한 일을 못 했다.)",
+        "bold_words": [
+          "took up"
+        ],
+        "id": 26
+      }
+    ]
   }
 }
