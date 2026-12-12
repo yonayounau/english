@@ -173504,5 +173504,332 @@
         "id": 5
       }
     ]
+  },
+  "2026-12-12": {
+    "name": "except → 기본 3가지 활용 유형 ( except / except for 차이 ) ( 영어회화 )",
+    "youtube_url": "https://youtu.be/mUjn4BXyOM8",
+    "keywords": [
+      {
+        "en": "<span style=\"color:#487CA5\"><strong>except</strong></span>",
+        "ko": "여럿 중 하나 혹은 소수를 제외시킬 때",
+        "bold_words": [
+          "except"
+        ],
+        "id": 1
+      },
+      {
+        "en": "I got a reply from everyone <strong>except (for)</strong> Todd and Stacey.",
+        "ko": "토드랑 스테이시 빼고는 다 답장을 받았어",
+        "bold_words": [
+          "except (for)"
+        ],
+        "id": 2
+      },
+      {
+        "en": "I like(eat) everything <strong>except (for)</strong>bean noodles.",
+        "ko": "저는 콩국수 빼고는 다 잘먹어요",
+        "bold_words": [
+          "except (for)"
+        ],
+        "id": 3
+      },
+      {
+        "en": "They sell everything<strong> except (for)</strong> cigarettes.",
+        "ko": "담배 배고 다팔아",
+        "bold_words": [
+          "except (for)"
+        ],
+        "id": 4
+      },
+      {
+        "en": "<span style=\"color:#B84C75\"><strong>except for</strong></span>",
+        "ko": "어떤 주장이 전적으로 사실이 아니게 하는 예외적인 것을 제외시켜 말할 때",
+        "bold_words": [
+          "except for"
+        ],
+        "id": 5
+      },
+      {
+        "en": "",
+        "ko": "결론 : 애매한 상황이 많으니까 except for 을 사용하면 됨",
+        "bold_words": [],
+        "id": 6
+      },
+      {
+        "en": "Your essay looks perfect <strong>except for</strong> a few spelling errors.",
+        "ko": "네 에세이는 철자 오류 몇 개만 빼면 완벽해.",
+        "bold_words": [
+          "except for"
+        ],
+        "id": 7
+      },
+      {
+        "en": "<strong>except that S V</strong>",
+        "ko": "두 번째의 유형과 같지만  문장",
+        "bold_words": [
+          "except that S V"
+        ],
+        "id": 8
+      },
+      {
+        "en": "I’m really happy with where I live now except that it’s a little far from where I work.",
+        "ko": "지금 내가 사는 곳에 만족한다. 단, 내가 일하는 곳에서 먼 것 빼고는",
+        "bold_words": [],
+        "id": 9
+      },
+      {
+        "en": "It’s a really nice coffee shop except that the chairs are a little uncomfortable.",
+        "ko": "의자들이 불편한거 빼고는 아주 좋은 커피샵이에요.",
+        "bold_words": [],
+        "id": 10
+      },
+      {
+        "en": "I got a reply from everyone except Todd and Stacey",
+        "ko": "",
+        "bold_words": [],
+        "id": 11
+      },
+      {
+        "en": "I like everything except (for) been noodles.",
+        "ko": "",
+        "bold_words": [],
+        "id": 12
+      },
+      {
+        "en": "They sell everything except for cigarettes.",
+        "ko": "",
+        "bold_words": [],
+        "id": 13
+      },
+      {
+        "en": "Your essay is perfecet except for cigarettes.",
+        "ko": "",
+        "bold_words": [],
+        "id": 14
+      },
+      {
+        "en": "I really happy with where I live now except that it’s a little far from where I live",
+        "ko": "",
+        "bold_words": [],
+        "id": 15
+      },
+      {
+        "en": "It’s really nice coffee shop except that the cairs are a little uncomfortable.",
+        "ko": "",
+        "bold_words": [],
+        "id": 16
+      }
+    ],
+    "my_sentences": [
+      {
+        "en": "",
+        "ko": "except (여럿 중 하나 혹은 소수를 제외시킬 때)",
+        "bold_words": [],
+        "id": 1
+      },
+      {
+        "en": "",
+        "ko": "everyone, everything, every day, all 같은 전체를 나타내는 말 뒤에서 특정 대상(명사)을 쏙 뺄 때 씁니다. (for는 생략 가능)",
+        "bold_words": [],
+        "id": 2
+      },
+      {
+        "en": "The store is open every day <strong>except (for) Sundays.</strong>",
+        "ko": "(그 가게는 일요일 빼고는 매일 문을 열어요.)",
+        "bold_words": [
+          "except (for) Sundays."
+        ],
+        "id": 3
+      },
+      {
+        "en": "Everyone passed the exam <strong>except (for) Tom.</strong>",
+        "ko": "(톰 빼고는 모두 시험에 합격했어.)",
+        "bold_words": [
+          "except (for) Tom."
+        ],
+        "id": 4
+      },
+      {
+        "en": "I cleaned the whole house <strong>except (for) the basement.</strong>",
+        "ko": "(지하실 빼고는 집 전체를 다 청소했어.)",
+        "bold_words": [
+          "except (for) the basement."
+        ],
+        "id": 5
+      },
+      {
+        "en": "All my friends are married<strong> except (for) me.</strong>",
+        "ko": "(나 빼고 내 친구들은 다 결혼했어.)",
+        "bold_words": [
+          "except (for) me."
+        ],
+        "id": 6
+      },
+      {
+        "en": "You can use any computer here<strong> except (for) this one.</strong>",
+        "ko": "(이것 빼고 여기 있는 어떤 컴퓨터든 쓰셔도 됩니다.)",
+        "bold_words": [
+          "except (for) this one."
+        ],
+        "id": 7
+      },
+      {
+        "en": "<strong>except for</strong>",
+        "ko": "(전체를 평가할 때, 옥에 티/예외적인 요소 하나를 뺄 때)",
+        "bold_words": [
+          "except for"
+        ],
+        "id": 8
+      },
+      {
+        "en": "The trip was grea<strong>t except for</strong> the rainy weather.",
+        "ko": "(비 온 날씨만 빼면 여행은 정말 좋았어.)",
+        "bold_words": [
+          "t except for"
+        ],
+        "id": 9
+      },
+      {
+        "en": "The room was completely silent<strong> except for the ticking clock.</strong>",
+        "ko": "(째깍거리는 시계 소리만 빼면 방 안은 완전히 고요했다.)",
+        "bold_words": [
+          "except for the ticking clock."
+        ],
+        "id": 10
+      },
+      {
+        "en": "The jacket fits me well <strong>except for the sleeves, </strong>which are a bit long.",
+        "ko": "(소매가 좀 긴 것만 빼면 그 재킷은 나한테 잘 맞아.)",
+        "bold_words": [
+          "except for the sleeves,"
+        ],
+        "id": 11
+      },
+      {
+        "en": "Everything went smoothly<strong> except for </strong>a minor delay at the airport.",
+        "ko": "(공항에서 약간의 지연이 있었던 것만 빼면 모든 게 순조로웠어.)",
+        "bold_words": [
+          "except for"
+        ],
+        "id": 12
+      },
+      {
+        "en": "He is a great boss<strong> except for </strong>his short temper.",
+        "ko": "(성격이 좀 급한 것만 빼면 그는 정말 좋은 상사야.)",
+        "bold_words": [
+          "except for"
+        ],
+        "id": 13
+      },
+      {
+        "en": "except that + S + V",
+        "ko": "예외로 빼고 싶은 내용이 단순한 명사구가 아니라 하나의 완전한 문장(상황 설명)일 때 사용합니다.",
+        "bold_words": [],
+        "id": 14
+      },
+      {
+        "en": "<strong>I’</strong>d love to join you, <strong>except that </strong>I have to work late tonight.",
+        "ko": "(나도 같이 가고 싶지만, 오늘 밤에 야근을 해야 하는 것만 빼고 말이야. / 야근만 아니면 같이 가고 싶어.)",
+        "bold_words": [
+          "I’",
+          "except that"
+        ],
+        "id": 15
+      },
+      {
+        "en": "The two dresses look identical <strong>except that </strong>one is slightly darker.",
+        "ko": "(하나가 살짝 더 어두운 색이라는 것만 빼면 두 드레스는 똑같아 보여.)",
+        "bold_words": [
+          "except that"
+        ],
+        "id": 16
+      },
+      {
+        "en": "We had a wonderful time at the hotel <strong>except that</strong> the Wi-Fi was really slow.",
+        "ko": "(와이파이가 정말 느렸던 것만 빼면 호텔에서 멋진 시간을 보냈어.)",
+        "bold_words": [
+          "except that"
+        ],
+        "id": 17
+      },
+      {
+        "en": "I know nothing about him<strong> except that </strong>he used to live in London.",
+        "ko": "(그가 예전에 런던에 살았다는 것 외에는 그에 대해 아는 게 전혀 없어.)",
+        "bold_words": [
+          "except that"
+        ],
+        "id": 18
+      },
+      {
+        "en": "The movie was entertaining<strong> except that t</strong>he ending felt a bit rushed.",
+        "ko": "(결말이 좀 급하게 끝난 느낌이 들었던 것만 빼면 그 영화는 재미있었어.)",
+        "bold_words": [
+          "except that t"
+        ],
+        "id": 19
+      },
+      {
+        "en": "<strong>except</strong>",
+        "ko": "빼기 (제외 / -)",
+        "bold_words": [
+          "except"
+        ],
+        "id": 20
+      },
+      {
+        "en": "",
+        "ko": "전체에서 특정 대상을 쏙 빼버릴 때 씁니다.",
+        "bold_words": [],
+        "id": 21
+      },
+      {
+        "en": "<strong>Everyone came except Tom.</strong>",
+        "ko": "(톰을 빼고 다 왔다. → 톰은 안 옴)",
+        "bold_words": [
+          "Everyone came except Tom."
+        ],
+        "id": 22
+      },
+      {
+        "en": "<strong>besides</strong>",
+        "ko": "더하기 (추가 / ~외에도 / +) 이미 있는 것에 하나를 더 얹어서 포함할 때 씁니다.",
+        "bold_words": [
+          "besides"
+        ],
+        "id": 23
+      },
+      {
+        "en": "<strong>Everyone came besides Tom.</strong>",
+        "ko": "(톰 외에도 다 왔다. → 톰도 왔고, 다른 사람들도 다 옴)",
+        "bold_words": [
+          "Everyone came besides Tom."
+        ],
+        "id": 24
+      },
+      {
+        "en": "It was a really nice restaurant except that it wasn't very clean.",
+        "ko": "약간 깨끗하지 않은 것 빼고는 오늘 먹은 음식점 최고있어요.",
+        "bold_words": [],
+        "id": 25
+      },
+      {
+        "en": "I eat everything except raw oyster.",
+        "ko": "생굴을 빼고는 모든 걸 잘먹어요.",
+        "bold_words": [],
+        "id": 26
+      },
+      {
+        "en": "I will do anything except for deal with her.",
+        "ko": "그녀를 상대하는 일을 제외하고는 모두 다 할게요.",
+        "bold_words": [],
+        "id": 27
+      },
+      {
+        "en": "It was perfect holiday except that it rained the whole time.",
+        "ko": "비가 오는 것만 제외하면 완벽한 여행이었어요.",
+        "bold_words": [],
+        "id": 28
+      }
+    ]
   }
 }
